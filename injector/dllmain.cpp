@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
 // DLL loaded into AssettoCorsaEVO.exe (D3D12), typically as a dxgi.dll proxy.
 //
 // Captures to OBS:

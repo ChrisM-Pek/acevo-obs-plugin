@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
 add_library(acevo_injector SHARED
     dllmain.cpp
 )

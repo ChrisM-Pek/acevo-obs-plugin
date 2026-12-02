@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
 # Build against cloned libobs headers (32.0.2) and obs.lib import library
 # generated from the local OBS install.
 

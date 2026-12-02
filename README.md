@@ -1,5 +1,7 @@
 # acevo-obs-plugin
 
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
+
 ⚠️⚠️⚠️VibeCoded This for a friend i don't know ball about anything feel free to fork & make it better or pull request⚠️⚠️⚠️
 
 My discord: porc_ypic
@@ -200,3 +202,18 @@ Just delete `dxgi.dll` and `dxgi_orig.dll` from the game folder.
   `dxgi_orig.dll` before any online session.
 - **Reversible.** Everything is non-destructive: deleting both DLLs restores the original game.
 - Not affiliated with Kunos Simulazioni.
+
+---
+
+## License
+
+This project is licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International** license (**CC BY-NC-SA 4.0**).
+
+- ✅ **Fork, modify and share** — you are free to fork this project, improve it and submit pull requests.
+- ❌ **No commercial use** — you may not sell it, or use it in a product or service primarily intended for commercial advantage or monetary compensation.
+- ❌ **No closed-source distribution** — if you distribute a modified version, it must remain under this same license.
+- 📝 **Attribution** — credit **ChrisM-Pek** and link back to this repository.
+
+See [LICENSE](LICENSE) for the full legal text and the [Creative Commons summary](https://creativecommons.org/licenses/by-nc-sa/4.0/) for a human-readable overview.
+
+This license covers the original code in this repository. Third-party components keep their own licenses: OBS Studio's `libobs` is GPL-2.0-or-later, and MinHook is BSD-2-Clause (both are fetched/linked at build time, not relicensed here).

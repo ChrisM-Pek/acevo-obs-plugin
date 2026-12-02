@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
 cmake_minimum_required(VERSION 3.21)
 project(acevo_obs_plugin LANGUAGES CXX)
 

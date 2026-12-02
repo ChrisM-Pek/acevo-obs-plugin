@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
 // OBS Studio plugin: displays the shared texture published by the injected DLL
 // in the game (main view and mirror feeds).
 

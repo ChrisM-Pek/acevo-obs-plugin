@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
 // Minimal injector: loads acevo_obs.dll into AssettoCorsaEVO.exe via
 // CreateRemoteThread(LoadLibraryW).
 //
